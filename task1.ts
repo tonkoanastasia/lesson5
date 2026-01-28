@@ -4,6 +4,9 @@ function sum(n: number) {
   for (let i = 0; i <= n; i++) {
     total = total + i;
   }
+  if (!Number.isInteger(n)) {
+    total = total + n;
+  }
   console.log(total);
 }
-sum(2);
+sum(2.5);
